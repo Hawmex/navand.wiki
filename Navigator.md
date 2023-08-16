@@ -21,19 +21,29 @@ It also has the following concepts:
   latest modal, and if there are no modals left, the latest route should be
   popped.
 
-# Route Types
+# Features
 
-- Wildcard (`*`)
-- Dynamic (`:<parameterName>`)
-- Static (`<segment-name>`)
+- Modals (that behave the same as native modals)
+- Nested routes
+- Redirects
+- 3 Route Types
+  - Wildcard (`*`)
+  - Dynamic (`:<parameterName>`)
+  - Static (`<segment-name>`)
 
-**NOTE:** You should follow the exact naming conventions mentioned above.
-Route paths such as `:lat-:long`, `comment-:id`, and `first/second/third` are
-not supported. Look at the following examples for nested routes.
+  **NOTE:** You should follow the exact naming conventions mentioned above.
+  Route paths such as `:lat-:long`, `comment-:id`, and `first/second/third`
+  are not supported. Look at the following examples for nested routes.
 
 # Examples
 
+First, you have to define your `Navigator` instance containing all the routes
+your app has. Then, you can call the navigation methods statically available
+on `Navigator` through your app.
+
 ## Defining Routes
+
+You can define routes like the following code:
 
 ```dart
 Navigator(
@@ -73,6 +83,9 @@ Navigator(
 ```
 
 ## Navigating
+
+4 static methods are available on `Navigator` that can be used to
+navigate through your app:
 
 ```dart
 // Popping the latest modal or the latest route.
