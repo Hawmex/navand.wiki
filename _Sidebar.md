@@ -4,6 +4,6 @@ Overview
 
 Core Concepts
 
-- [Animation](./Navand's-Animations)
-- [Navigation](./Navand's-Navigator)
-- [Extension](./Extending-Navand's-API)
+- [Animations](./Animations)
+- [Navigator](./Navigator)
+- [API Extension](./API-Extension)
