@@ -5,8 +5,9 @@ applied to widgets once the have mounted in the node tree.
 
 ## Simple Animations
 
+The following snippet animates the `Text` once it mounts.
+
 ```dart
-// Animating a widget once it mounts.
 const Text(
   'Hello World!',
   animation: Animation(
@@ -22,6 +23,8 @@ const Text(
 ```
 
 ## Infinite Animations
+
+The following snippet animates the `Text` once it mounts until it unmounts.
 
 ```dart
 const Text(
@@ -41,9 +44,10 @@ const Text(
 
 ## Animations on Updates
 
+The following snippet animates the `Text` once it mounts and every time
+`name` is updated by passing a key to it that serializes `name`.
+
 ```dart
-// To animate the following widget every time `name` is updated,
-// pass a key to it that serializes `name`.
 Text(
   'Hello $name',
   key: name.toString(),
