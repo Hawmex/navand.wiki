@@ -2,7 +2,7 @@ Overview
 
 - [Getting Started](./Getting-Started)
 
-Core Concepts
+Core Features
 
 - [Animations](./Animations)
 - [Navigator](./Navigator)
