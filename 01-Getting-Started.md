@@ -1,4 +1,4 @@
-# Install Navand's Command-Line Tool
+# Installing Navand's Command-Line Tool
 
 To get started, install Navand's command-line tool first:
 
@@ -12,7 +12,7 @@ To learn more about Navand's command-line tool, run:
 navand --help
 ```
 
-# Set Up Your App
+# Setting Up Your App
 
 Head to the directory in which you want to set up your application and run:
 
@@ -23,7 +23,7 @@ navand create my_first_navand_app
 **NOTE:** You should pass just the app name to `navand create`. Arguments like
 `path/to/my_new_navand_app` are not supported.
 
-# Serve Your App
+# Serving Your App
 
 After setting up your project is done, head to your app's directory:
 
@@ -43,7 +43,7 @@ webdev serve
 dart pub global activate webdev
 ```
 
-# Build Your App
+# Building Your App
 
 To build your app, run:
 
