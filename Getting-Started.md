@@ -20,7 +20,7 @@ Head to the directory in which you want to set up your application and run:
 navand create my_first_navand_app
 ```
 
-**NOTE:** You should pass just the app name to `navand create`. Arguments like
+**NOTE:** You should pass just the app name to `navand create`. Values like
 `path/to/my_new_navand_app` are not supported.
 
 # Serving Your App
