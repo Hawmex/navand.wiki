@@ -1,11 +1,28 @@
-Navand's animations are very similar to CSS's and JavaScript's. They are
-applied to widgets once the have mounted in the node tree.
+Navand's animations are very similar to animations in CSS and JavaScript.
+They are applied to widgets once they have mounted in the node tree.
+
+# Implementation
+
+This is the implementation of `Animation` constructor:
+
+```dart
+const Animation({
+  required this.keyframes,
+  this.duration = Duration.zero,
+  this.startDelay = Duration.zero,
+  this.endDelay = Duration.zero,
+  this.easing = Easing.linear,
+  this.direction = AnimationDirection.normal,
+  this.fillMode = AnimationFillMode.none,
+  this.iterations = 1,
+});
+```
 
 # Examples
 
 ## Simple Animations
 
-The following snippet animates the `Text` once it mounts.
+In the following snippet the `Text` is animated once it mounts.
 
 ```dart
 const Text(
@@ -24,7 +41,8 @@ const Text(
 
 ## Infinite Animations
 
-The following snippet animates the `Text` once it mounts until it unmounts.
+In the following snippet the `Text` is animated once it mounts until
+it unmounts.
 
 ```dart
 const Text(
@@ -44,8 +62,9 @@ const Text(
 
 ## Animations on Updates
 
-The following snippet animates the `Text` once it mounts and every time
-`name` is updated by passing a key to it that serializes `name`.
+In the following snippet the `Text` is animated once it mounts and
+every time `name` is updated by passing a key to it that serializes
+`name`.
 
 ```dart
 Text(
