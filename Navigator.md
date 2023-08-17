@@ -49,7 +49,7 @@ You can define routes like the following code:
 Navigator(
   routes: [
     // Redirects are supported through `redirector`.
-    Route(path: '', redirector: (final context, final state) => 'home'),
+    Route(path: '', redirector: (final context, final state) => '/home'),
     Route(
       path: 'home',
       builder: (final context, final state) => const Text('Home'),
