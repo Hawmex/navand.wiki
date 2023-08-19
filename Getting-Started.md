@@ -25,7 +25,7 @@ navand create my_first_navand_app
 
 # Serving Your App
 
-After setting up your project is done, head to your app's directory:
+After setting up your project, head to your app's directory:
 
 ```
 cd my_first_navand_app
