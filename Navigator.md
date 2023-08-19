@@ -1,6 +1,6 @@
-# Key Concepts
+# The Key Concepts
 
-Navand has its own navigator that uses browser's History API. It has two main
+Navand has its own navigator that uses the browser's History API. It has two main
 entities:
 
 - Routes: They are entities like typical routes and have a corresponding path
@@ -8,16 +8,16 @@ entities:
   the users' actions.
 - Modals: They are entities like dialogs, navigation drawers, bottom sheets,
   etc. that rely on users' actions or the flow of the application. They don't
-  have a corresponding path in the URL because they must be prompted to the
+  have a corresponding path in the URL because they must be shown to the
   user in specific conditions and in response to their actions.
 
 It also has the following concepts:
 
 - Only a single instance of `Navigator` should be created in the app.
 - Because modals should be accessible only through users' actions or the flow
-  of the application, browser's forward button should disabled (in the same way
-  that most modern native apps don't have one).
-- When browser's back button is pressed or `Navigator.pop` is called, the
+  of the application, the browser's forward button should be disabled (in the
+  same way that most modern native apps don't have one).
+- When the browser's back button is pressed or `Navigator.pop` is called, the
   latest modal, and if there are no modals left, the latest route should be
   popped.
 
