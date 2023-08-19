@@ -1,4 +1,4 @@
-Navand's animations are very similar to animations in CSS and JavaScript.
+Navand's animations are very similar to the animations in CSS and JavaScript.
 They are applied to widgets once they have mounted in the node tree.
 
 # Implementation
