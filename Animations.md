@@ -1,9 +1,9 @@
-Navand's animations are very similar to the animations in CSS and JavaScript.
-They are applied to widgets once they have been mounted on the node tree.
+Navand's animations are very similar to animations in CSS and JavaScript.
+They are applied to widgets once they have mounted on the node tree.
 
 # Implementation
 
-This is the implementation of `Animation` constructor:
+The following code is the implementation of the `Animation` constructor:
 
 ```dart
 const Animation({
