@@ -5,7 +5,7 @@ entities:
 
 - Routes: They are entities like typical routes and have a corresponding path
   in the URL. They are generally accessible in the application regardless of
-  the users' actions.
+  the users' actions (except for the ones that need user authentication, of course).
 - Modals: They are entities like dialogs, navigation drawers, bottom sheets,
   etc. that rely on users' actions or the flow of the application. They don't
   have a corresponding path in the URL because they must be shown to the
@@ -26,7 +26,7 @@ It also has the following concepts:
 - Modals (that behave the same as native modals)
 - Nested routes
 - Redirects
-- 3 Route Types
+- 3 types of routes
   - Wildcard (`*`)
   - Dynamic (`:<parameterName>`)
   - Static (`<segment-name>`)
@@ -43,7 +43,7 @@ on `Navigator` through your app.
 
 ## Defining Routes
 
-You can define routes like the following code:
+You can define routes like this:
 
 ```dart
 Navigator(
