@@ -37,7 +37,7 @@ And serve it:
 webdev serve
 ```
 
-**NOTE:** Activate `webdev` globally if you haven't already.
+**NOTE:** Activate `webdev` globally in case you haven't already.
 
 ```
 dart pub global activate webdev
