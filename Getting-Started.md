@@ -34,13 +34,7 @@ cd my_first_navand_app
 And serve it:
 
 ```
-webdev serve
-```
-
-**NOTE:** Activate `webdev` globally in case you haven't already.
-
-```
-dart pub global activate webdev
+navand serve
 ```
 
 # Building Your App
@@ -48,7 +42,13 @@ dart pub global activate webdev
 To build your app, run:
 
 ```
-webdev build
+navand build
+```
+
+**NOTE:** Activate `webdev` globally in case you haven't already.
+
+```
+dart pub global activate webdev
 ```
 
 The output can be found in `build/`.
