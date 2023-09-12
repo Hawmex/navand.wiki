@@ -89,16 +89,16 @@ navigate through your app:
 
 ```dart
 // Popping the latest modal or the latest route.
-Navigator.pop();
+await Navigator.pop();
 
 // Pushing a new route.
-Navigator.pushRoute('/about');
+await Navigator.pushRoute('/about');
 
 // Replacing the current route.
-Navigator.replaceRoute('/about');
+await Navigator.replaceRoute('/about');
 
 // Pushing a new modal
-Navigator.pushModal(
+await Navigator.pushModal(
   onPop: () {
     // Closing the modal in the UI.
   },
