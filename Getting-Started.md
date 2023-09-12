@@ -45,10 +45,4 @@ To build your app, run:
 navand build
 ```
 
-**NOTE:** Activate `webdev` globally in case you haven't already.
-
-```
-dart pub global activate webdev
-```
-
 The output can be found in `build/`.
