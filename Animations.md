@@ -23,11 +23,14 @@ const Animation({
 
 ## Simple Animations
 
-In the following snippet, the `Text` widget is animated once it mounts.
+In the following snippet, the `span` is animated once it mounts.
 
 ```dart
-const Text(
-  'Hello World!',
+const DomWidget(
+  'span'
+  children: [
+    Text('Hello World!')
+  ],
   animation: Animation(
     keyframes: [
       Keyframe(offset: 0, style: Style({'color': 'red'})),
@@ -42,12 +45,15 @@ const Text(
 
 ## Infinite Animations
 
-In the following snippet, the `Text` widget is animated when it mounts until
+In the following snippet, the `span` is animated when it mounts until
 it unmounts.
 
 ```dart
-const Text(
-  'Hello World!',
+const DomWidget(
+  'span'
+  children: [
+    Text('Hello World!')
+  ],
   animation: Animation(
     keyframes: [
       Keyframe(offset: 0, style: Style({'color': 'red'})),
@@ -63,13 +69,16 @@ const Text(
 
 ## Animations on Updates
 
-In the following snippet, the `Text` widget is animated once it mounts and
+In the following snippet, the `span` is animated once it mounts and
 every time `name` is updated. This behavior is achieved by passing a key to
 it that serializes `name`.
 
 ```dart
-Text(
-  'Hello $name',
+const DomWidget(
+  'span'
+  children: [
+    Text('Hello World!')
+  ],
   key: name.toString(),
   animation: Animation(
     keyframes: [
