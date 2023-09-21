@@ -3,7 +3,7 @@
 To get started, install Navand's command-line tool first:
 
 ```
-dart pub global activate navand
+dart pub global activate navand_cli
 ```
 
 To learn more about Navand's command-line tool, run:
